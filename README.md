@@ -17,6 +17,13 @@ The workflow is simple:
 
 The project uses Python, Streamlit, PDF text extraction, and OpenRouter/Gemini model access for AI-powered generation.
 
+## Learning Goals
+
+The goal of this project was to explore how AI can assist students by transforming study material into structured summaries and exam-style revision content.
+
+The project combines PDF processing, prompt engineering, AI model integration, and educational workflow design into a simple student-focused application.
+
+
 ## Features
 
 ### PDF Text Extraction
