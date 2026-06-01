@@ -1,86 +1,173 @@
-# Study Notes Summarizer & Quiz Generator
-AI-Driven Development — 30-Day Challenge  
-Task 4 — Submitted by: Muhammad Shoaib  
+# Study Notes AI Agent
 
-## 📘 Overview
-This project is a Study Notes Summarizer and Quiz Generator built using:
+Study Notes AI Agent is an AI-powered Streamlit app that summarizes PDF study notes and generates exam-style quizzes.
 
-- OpenAgents SDK  
-- Streamlit  
-- OpenRouter API (Gemini model)  
-- PyPDF for PDF text extraction  
-- Gemini CLI (for theory + CLI screenshot requirement)
+The app allows a student to upload a PDF, extract study content, generate a clean summary, and create quiz questions from the same material. It was built to practice AI-assisted education workflows, PDF processing, prompt-based generation, and Streamlit app development.
 
-The app allows a student to upload a PDF, extract study text, generate a clean summary, and finally create an exam-style quiz.
+## Project Overview
 
----
+This project focuses on helping students convert long study notes into useful revision material.
 
-## ✨ Features
-### 1. PDF Summarizer
-- Upload any PDF  
-- Text extracted using PyPDF  
-- Summary generated using agent instructions  
-- Displayed in clean section with headings + bullets  
+The workflow is simple:
 
-### 2. Quiz Generator
-- Uses original PDF text  
-- Generates:
-  - 5 MCQs (A–D)
-  - 5 Short Questions
-- Strict exam-style formatting
+1. Upload a PDF file.
+2. Extract text from the PDF.
+3. Generate a structured summary.
+4. Generate an exam-style quiz from the extracted content.
 
----
+The project uses Python, Streamlit, PDF text extraction, and OpenRouter/Gemini model access for AI-powered generation.
 
-## 🧠 AI Models Used
-- **google/gemini-2.0-flash-001** (through OpenRouter)
+## Features
 
----
+### PDF Text Extraction
 
-## 📂 Project Structure
-task4_study_notes_agent/
-│── app.py
-│── agent.py
-│── pdf_utils.py
-│── requirements.txt
-│── README.md
-│── .env (NOT included)
-└── Screenshots/
+* Upload PDF study material
+* Extract readable text from PDF files
+* Use the extracted text as the source for summary and quiz generation
 
----
+### AI Summary Generator
 
-## 🖼 Screenshots
-All screenshots required by the instructor are placed in:
+* Generates clean study summaries
+* Organizes content into readable sections
+* Helps students revise long notes faster
 
+### Quiz Generator
 
-Screenshots/
+* Generates exam-style questions from the PDF content
+* Includes multiple-choice questions
+* Includes short questions
+* Uses the original study material as context
 
-This includes:
-- App UI  
-- PDF Upload  
-- Summary  
-- Quiz  
-- Gemini CLI prompt screenshot  
+### Streamlit Interface
 
----
+* Simple web app interface
+* PDF upload support
+* Summary output section
+* Quiz output section
 
-## 🧪 How to Run
-1. Create a virtual environment  
-2. Install dependencies:
+## Tech Stack
 
+* Python
+* Streamlit
+* OpenRouter API
+* Gemini-compatible model access
+* PyPDF
+* OpenAI-compatible client
+* python-dotenv
+
+## AI Model
+
+The project uses:
+
+```txt
+google/gemini-2.0-flash-001
+```
+
+through OpenRouter.
+
+## Project Structure
+
+```bash
+study-notes-ai-agent/
+├── app.py
+├── agent.py
+├── ai_utils.py
+├── pdf_utils.py
+├── check_key.py
+├── requirements.txt
+├── Screenshots/
+└── README.md
+```
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Shoaibstat876/study-notes-ai-agent.git
+```
+
+Go to the project folder:
+
+```bash
+cd study-notes-ai-agent
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment on Windows:
+
+```bash
+.\.venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
-3. Run Streamlit
+```
 
+Create a `.env` file in the project root:
+
+```env
+OPENROUTER_API_KEY=your_openrouter_api_key_here
+AI_PROVIDER=openrouter
+```
+
+## Running the App
+
+Start the Streamlit app:
+
+```bash
 streamlit run app.py
+```
 
----
+Then open the local URL shown in the terminal.
 
-## 📎 CLI Screenshot
-Included inside `/Screenshots/`.
+## Security
 
----
+API keys are loaded from environment variables.
 
-## ✔ Status
-Project fully complete and ready for submission.
+The `.env` file is not included in this repository and should never be committed to GitHub.
 
+Before making this repository public, make sure screenshots, logs, and documentation do not expose API keys or private environment variables.
 
+## What I Practiced
 
+* Python app structure
+* Streamlit app development
+* PDF text extraction
+* AI API integration
+* Prompt-based summarization
+* Quiz generation workflow
+* Environment variable handling
+* Educational AI tool design
+
+## Current Status
+
+This is a functional AI study assistant prototype.
+
+It can extract text from PDFs, generate study summaries, and create quiz-style questions. It is not a production learning management system yet.
+
+## Future Improvements
+
+* Add support for larger PDFs
+* Add better PDF text cleaning
+* Add quiz difficulty levels
+* Add downloadable summary and quiz files
+* Add answer key generation
+* Add user authentication
+* Add saved study sessions
+* Add export to PDF or DOCX
+* Add deployment documentation
+* Add automated tests for utility functions
+
+## Author
+
+**Muhammad Shoaib Abdul Shakoor**
+
+Focused on AI automation, full-stack development, backend APIs, frontend interfaces, and practical AI-native applications.
